@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,customer_type,total_orders,total_spent
+CU10001,Amina,Khan,amina.khan@gmail.com,+923001234567,Mardan,KP,2022-01-15,Consumer,5,1250.50
+CU10002,SARA,Ali,sara.ali@yahoo.com,03011234567,PESHAWAR,KP,15/02/2022,consumer,8,2400
+CU10003,Omar,Ahmed,,+923331234567, Lahore ,Punjab,2022/03/10,Small Business,12,$3500
+CU10004,Bilal,Malik,bilal.malik@gmail.com,N/A,Islamabad,ICT,03-14-2022,Enterprise,ten,5000
+CU10005,HASSAN,Shah,hassan.shah@gmail.com,03121234567,karachi,Sindh,2022-04-20,Consumer,3,750.25
+CU10006,Zara,Hussain,zara.hussain@gmail.com,+923451234567,Multan,Punjab,20-Apr-22,Small Bus.,6,1800
+CU10007,Noor,Ali,noor.ali@gmail.com,03001234567,Swat,KP,########,Consumer,4,900
+CU10008,Ali,Raza,ali.raza@gmail.com,03131234567,Quetta,Balochistan,2022-06-12,Enterprise,15,7200
+CU10009,Maya,Brown,maya.brown@gmail.com,12345,Lahore,Punjab,12/06/2022,consumer,2,450
+CU10010,Usman,Iqbal,usman.iqbal@gmail.com,+923001112233,Peshawar,KP,2022-07-01,Small Business,7,2100
+CU10011,Fatima,Malik,fatima.malik@gmail.com,03001234567,Mardan,KP,2022-07-15,Consumer,5,1250
+CU10012,Hamza,Shah,hamza.shah@gmail.com,,Islamabad,ICT,15-08-2022,Enterprise,9,4500
+CU10013,Lina,Ahmed,lina.ahmed@gmail.com,+923331112222,karachi,Sindh,2022-08-20,Small Business,11,3200
+CU10014,Ahmed,Khan,ahmed.khan@gmail.com,03009998877,Lahore,Punjab,2022-09-05,Consumer,4,$850
+CU10015,Hira,Hussain,hira.hussain@gmail.com,03121234567, Swat ,KP,05/09/2022,consumer,6,1600
+CU10016,Daniel,Smith,daniel.smith@gmail.com,not available,Multan,Punjab,2022-10-10,Enterprise,14,6800
+CU10017,Sophia,Wilson,sophia.wilson@gmail.com,+923451234000,Peshawar,KP,10-Oct-22,Small Business,8,2200
+CU10018,Jacob,Taylor,jacob.taylor@gmail.com,03001112223,QUETTA,Balochistan,2022-11-01,Consumer,3,600
+CU10019,Mariam,Raza,mariam.raza@gmail.com,03135556677,Islamabad,ICT,2022-11-15,Small Bus.,ten,1900
+CU10020,Ryan,Lee,ryan.lee@gmail.com,+923001234000,Lahore,Punjab,2022-12-01,Enterprise,20,9500
+CU10021,Amina,Ali,amina.ali@gmail.com,03001234568,Mardan,KP,2023-01-05,Consumer,7,1750
+CU10022,Sara,Ahmed,sara.ahmed@gmail.com,03121234569,Peshawar,KP,05/01/2023,Small Business,12,3000
+CU10023,Omar,Malik,omar.malik@gmail.com,+923331234000,Karachi,Sindh,2023-01-20,consumer,4,800
+CU10024,Bilal,Khan,bilal.khan@gmail.com,03001234000,Islamabad,ICT,2023-02-01,Enterprise,18,8200
+CU10025,Zara,Shah,zara.shah@gmail.com,,Multan,Punjab,2023-02-15,Consumer,5,1250
+CU10026,Noor,Hussain,noor.hussain@gmail.com,03121112222,Swat,KP,2023-03-01,Small Business,9,2700
+CU10027,Ali,Ahmed,ali.ahmed@gmail.com,+923001111111, Lahore,Punjab,2023-03-15,Consumer,3,600
+CU10028,Maya,Khan,maya.khan@gmail.com,03002223334,Quetta,Balochistan,2023-04-01,Enterprise,15,7000
+CU10029,Usman,Raza,usman.raza@gmail.com,INVALID,Karachi,Sindh,2023-04-15,Small Bus.,7,2100
+CU10030,Fatima,Shah,fatima.shah@gmail.com,03129998877,Peshawar,KP,2023-05-01,Consumer,6,1500
+CU10031,Hamza,Ali,hamza.ali@gmail.com,+923331111222,Mardan,KP,2023-05-15,Enterprise,11,5500
+CU10032,Lina,Malik,lina.malik@gmail.com,03001234567,ISLAMABAD,ICT,2023-06-01,Small Business,8,2400
+CU10033,Ahmed,Hussain,ahmed.hussain@gmail.com,03121234567,Multan,Punjab,2023-06-15,Consumer,-1,500
+CU10034,Hira,Khan,hira.khan@gmail.com,03005556677,Swat,KP,2023-07-01,Enterprise,16,8000
+CU10035,Daniel,Wilson,daniel.wilson@gmail.com,+923451112233,Quetta,Balochistan,2023-07-15,Consumer,4,900
+CU10036,Sophia,Brown,sophia.brown@gmail.com,03120001111,Karachi,Sindh,2023-08-01,Small Business,10,3500
+CU10037,Jacob,Lee,jacob.lee@gmail.com,,Peshawar,KP,2023-08-15,Consumer,5,1250
+CU10038,Mariam,Taylor,mariam.taylor@gmail.com,03009990000,Lahore,Punjab,2023-09-01,Enterprise,22,10500
+CU10039,Ryan,Smith,ryan.smith@gmail.com,03121110000,Mardan,KP,2023-09-15,consumer,6,1800
+CU10040,Amina,Raza,amina.raza@gmail.com,+923001234567,Islamabad,ICT,2023-10-01,Small Business,9,2700
+CU10041,Sara,Malik,sara.malik@gmail.com,03001112222,Karachi,Sindh,2023-10-15,Consumer,3,750
+CU10042,Omar,Khan,omar.khan@gmail.com,03122223333,Swat,KP,2023-11-01,Enterprise,17,8500
+CU10043,Bilal,Ahmed,bilal.ahmed@gmail.com,03003334444,Peshawar,KP,2023-11-15,Small Bus.,8,2200
+CU10044,Zara,Ali,zara.ali@gmail.com,+923331234567,Quetta,Balochistan,2023-12-01,Consumer,5,1100
+CU10045,Noor,Shah,noor.shah@gmail.com,03125556666,Lahore,Punjab,2023-12-15,Enterprise,12,6000
+CU10046,Ali,Hussain,ali.hussain@gmail.com,03007778888,Mardan,KP,2024-01-01,Small Business,7,2100
+CU10047,Maya,Wilson,maya.wilson@gmail.com,03129998888,Multan,Punjab,2024-01-15,Consumer,4,950
+CU10048,Usman,Smith,usman.smith@gmail.com,+923451234567,Islamabad,ICT,2024-02-01,Enterprise,19,9200
+CU10049,Fatima,Brown,fatima.brown@gmail.com,03001234567,karachi,Sindh,2024-02-15,Consumer,6,1500
+CU10050,Hamza,Taylor,hamza.taylor@gmail.com,03121112222,Swat,KP,2024-03-01,Small Business,10,3000
+CU10051,Lina,Lee,lina.lee@gmail.com,03005556666,Peshawar,KP,2024-03-15,Consumer,5,1250
+CU10052,Ahmed,Raza,ahmed.raza@gmail.com,+923331234567,Lahore,Punjab,2024-04-01,Enterprise,14,7000
+CU10053,Hira,Malik,hira.malik@gmail.com,03127778888,Mardan,KP,2024-04-15,Small Business,8,2400
+CU10054,Daniel,Khan,daniel.khan@gmail.com,03009998877,Quetta,Balochistan,2024-05-01,Consumer,2,400
+CU10055,Sophia,Ahmed,sophia.ahmed@gmail.com,,Islamabad,ICT,2024-05-15,Enterprise,21,10000
+CU10056,Jacob,Shah,jacob.shah@gmail.com,03121112222,Multan,Punjab,2024-06-01,Small Bus.,9,2700
+CU10057,Mariam,Ali,mariam.ali@gmail.com,03001234567,Swat,KP,2024-06-15,Consumer,6,1400
+CU10058,Ryan,Hussain,ryan.hussain@gmail.com,+923451234567,Karachi,Sindh,2024-07-01,Enterprise,13,6500
+CU10059,Amina,Smith,amina.smith@gmail.com,03129998877,Peshawar,KP,2024-07-15,Consumer,4,800
+CU10060,Sara,Taylor,sara.taylor@gmail.com,03001112222,Lahore,Punjab,2024-08-01,Small Business,11,3300
+CU10061,Omar,Wilson,omar.wilson@gmail.com,+923331234567,Mardan,KP,2024-08-15,Consumer,7,1750
+CU10062,Bilal,Brown,bilal.brown@gmail.com,03125556666,Islamabad,ICT,2024-09-01,Enterprise,16,8000
+CU10063,Zara,Raza,zara.raza@gmail.com,03007778888,Multan,Punjab,2024-09-15,Small Business,9,2700
+CU10064,Noor,Khan,noor.khan@gmail.com,03121112222,Quetta,Balochistan,2024-10-01,Consumer,3,650
+CU10065,Ali,Malik,ali.malik@gmail.com,+923001234567,Swat,KP,2024-10-15,Enterprise,18,9000
+CU10066,Maya,Ahmed,maya.ahmed@gmail.com,03009998877,Karachi,Sindh,2024-11-01,Small Bus.,6,1800
+CU10067,Usman,Shah,usman.shah@gmail.com,03127778888,Peshawar,KP,2024-11-15,Consumer,5,1250
+CU10068,Fatima,Hussain,fatima.hussain@gmail.com,03001234567,Lahore,Punjab,2024-12-01,Enterprise,15,7500
+CU10069,Hamza,Lee,hamza.lee@gmail.com,+923451234567,Mardan,KP,2024-12-15,Small Business,12,3600
+CU10070,Lina,Smith,lina.smith@gmail.com,03121112222,Islamabad,ICT,2025-01-01,Consumer,4,1000
+CU10071,Ahmed,Taylor,ahmed.taylor@gmail.com,03005556666,Multan,Punjab,2025-01-15,Enterprise,20,9800
+CU10072,Hira,Brown,hira.brown@gmail.com,03129998877,Swat,KP,2025-02-01,Small Business,8,2400
+CU10073,Daniel,Ali,daniel.ali@gmail.com,03001112222,Karachi,Sindh,2025-02-15,Consumer,6,1500
+CU10074,Sophia,Khan,sophia.khan@gmail.com,+923331234567,Peshawar,KP,2025-03-01,Enterprise,17,8500
+CU10075,Jacob,Malik,jacob.malik@gmail.com,03125556666,Lahore,Punjab,2025-03-15,Small Business,10,3000
+CU10076,Mariam,Shah,mariam.shah@gmail.com,03007778888,Mardan,KP,2025-04-01,Consumer,5,1250
+CU10077,Ryan,Ahmed,ryan.ahmed@gmail.com,03121112222,Quetta,Balochistan,2025-04-15,Enterprise,13,6500
+CU10078,Amina,Hussain,amina.hussain@gmail.com,+923001234567,Islamabad,ICT,2025-05-01,Small Bus.,7,2100
+CU10079,Sara,Wilson,sara.wilson@gmail.com,03009998877,Swat,KP,2025-05-15,Consumer,3,750
+CU10080,Omar,Brown,omar.brown@gmail.com,03127778888,Karachi,Sindh,2025-06-01,Enterprise,22,11000
+CU10081,Bilal,Lee,bilal.lee@gmail.com,03001234567,Peshawar,KP,2025-06-15,Small Business,9,2700
+CU10082,Zara,Smith,zara.smith@gmail.com,+923451234567,Lahore,Punjab,2025-07-01,Consumer,4,900
+CU10083,Noor,Taylor,noor.taylor@gmail.com,03121112222,Mardan,KP,2025-07-15,Enterprise,16,8000
+CU10084,Ali,Shah,ali.shah@gmail.com,03005556666,Multan,Punjab,2025-08-01,Small Business,11,3300
+CU10085,Maya,Raza,maya.raza@gmail.com,03129998877,Quetta,Balochistan,2025-08-15,Consumer,6,1500
+CU10086,Usman,Malik,usman.malik@gmail.com,+923331234567,Islamabad,ICT,2025-09-01,Enterprise,19,9500
+CU10087,Fatima,Khan,fatima.khan@gmail.com,03001112222,Swat,KP,2025-09-15,Small Bus.,8,2400
+CU10088,Hamza,Ahmed,hamza.ahmed@gmail.com,03125556666,Karachi,Sindh,2025-10-01,Consumer,5,1250
+CU10089,Lina,Brown,lina.brown@gmail.com,03007778888,Peshawar,KP,2025-10-15,Enterprise,14,7000
+CU10090,Ahmed,Wilson,ahmed.wilson@gmail.com,+923001234567,Lahore,Punjab,2025-11-01,Small Business,10,3000
+CU10091,Hira,Lee,hira.lee@gmail.com,03121112222,Mardan,KP,2025-11-15,Consumer,7,1750
+CU10092,Daniel,Shah,daniel.shah@gmail.com,03009998877,Islamabad,ICT,2025-12-01,Enterprise,18,9000
+CU10093,Sophia,Raza,sophia.raza@gmail.com,03127778888,Multan,Punjab,2025-12-15,Small Business,12,3600
+CU10094,Jacob,Hussain,jacob.hussain@gmail.com,03001234567,Swat,KP,2026-01-01,Consumer,4,1000
+CU10095,Mariam,Smith,mariam.smith@gmail.com,+923451234567,Karachi,Sindh,2026-01-15,Enterprise,21,10500
+CU10096,Ryan,Khan,ryan.khan@gmail.com,03125556666,Peshawar,KP,2026-02-01,Small Bus.,9,2700
+CU10097,Amina,Ahmed,amina.ahmed@gmail.com,03007778888,Lahore,Punjab,2026-02-15,Consumer,6,1500
+CU10098,Sara,Malik,sara.malik@gmail.com,03121112222,Mardan,KP,2026-03-01,Enterprise,15,7500
+CU10099,Omar,Shah,omar.shah@gmail.com,03005556666,Quetta,Balochistan,2026-03-15,Small Business,8,2400
+CU10100,Bilal,Hussain,bilal.hussain@gmail.com,+923331234567,Islamabad,ICT,2026-04-01,Consumer,5,1250
